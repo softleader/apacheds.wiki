@@ -8,10 +8,10 @@ Welcome to the apacheds wiki!
 	docker pull hub.softleader.com.tw/apacheds
 	```
 
-1. 決定 & 建立 *<installation_directory>* 並 cd 到該目錄, 如 `/ldap-server`
+1. 決定 & 建立 *<installation_directory>*, 確認需給予寫入權限後 cd 到該目錄, 如 `/ldap-server`
 
 	```sh
-	$ mkdir -p /ldap-server && cd /ldap-server
+	$ mkdir -p /ldap-server && chmod a+w /ldap-server && cd /ldap-server
 	```
 
 	> *<installation_directory>* 也是用來儲存 apacheds 資料的目錄
