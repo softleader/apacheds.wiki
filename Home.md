@@ -17,7 +17,8 @@ Welcome to the apacheds wiki!
 1. Copy `docker-compose.yml`
 
 	```sh
-	$ docker run --rm -v "$(pwd)":/data hub.softleader.com.tw/apacheds cp /docker-compose.yml /data
+	$ docker run --rm -v "$(pwd)":/data hub.softleader.com.tw/apacheds \
+		cp /docker-compose.yml /data
 	```
 
 1. 啟動
