@@ -29,7 +29,7 @@ Welcome to the apacheds wiki!
 
 ## More
 
-1. 看 apacheds log
+1. 看 docker 啟動 log
 
 ```sh
 docker logs -f $(docker ps | grep apacheds | awk '{print $1}')
