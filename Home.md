@@ -27,3 +27,10 @@ Welcome to the apacheds wiki!
 	$ docker-compose up -d
 	```
 
+## More
+
+1. 看 apacheds log
+
+```sh
+docker logs -f $(docker ps | grep apacheds | awk '{print $1}')
+```
