@@ -29,6 +29,17 @@ Welcome to the apacheds wiki!
 	$ docker-compose up -d
 	```
 
+### Helm Chart
+
+1. Copy `softleader-apacheds`
+
+	```sh
+	$ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/apacheds cp -r /softleader-apacheds /data
+	```
+1. 部署:
+
+`./softleader-apacheds` 就是 chart 檔案, 裡面已經有一個包好的 `softleader-apacheds-1.0.0.tgz` 可以直接部署到 Kubernetes 上, 或是 copy `./softleader-apacheds/templates` 下的設定整合到你自己的 chart 中
+
 ## More
 
 1. 看 docker 啟動 log
