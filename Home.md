@@ -16,6 +16,8 @@ Welcome to the apacheds wiki!
 
 	> *<installation_directory>* 也是用來儲存 apacheds 資料的目錄
 
+### Docker Compose
+
 1. Copy `docker-compose.yml`
 
 	```sh
